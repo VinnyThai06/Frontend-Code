@@ -1,0 +1,112 @@
+HTML
+<nav class="navbar">
+  <h1 class="navbar__logo">FES </h1>
+  <div class="navbar__links">
+    <a href="#">Home</a>
+    <a href="#">Courses</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<section class="gallery">
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Eo_circle_indigo_number-1.svg/3840px-Eo_circle_indigo_number-1.svg.png" alt="Card 1">
+    <h2>Project One</h2>
+    <p>Clean and minimal layout.</p>
+    <button class="card__btn">View Project</button>
+  </div>
+
+  
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Eo_circle_indigo_number-2.svg/960px-Eo_circle_indigo_number-2.svg.png?_=20200417142620" alt="Card 2">
+    <h2>Project Two</h2>
+    <p>Flexible and responsive design.</p>
+    <button class="card__btn">View Project</button>
+  </div>
+
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Eo_circle_indigo_number-3.svg/960px-Eo_circle_indigo_number-3.svg.png?_=20200417142630" alt="Card 3">
+    <h2>Project Three</h2>
+    <p>Built using Flexbox principles.</p>
+    <button class="card__btn">View Project</button>
+  </div>
+</section>
+
+CSS
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #4337de;
+  color: white;
+  border-radius: 8px;
+}
+
+.navbar__logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 25px;
+}
+
+.navbar__links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar__links a:hover {
+  text-decoration: underline;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap:wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px;
+  background-color: #f7f7f7;
+}
+
+.card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s
+}
+
+.card:hover {
+  transform: scale(1.05)
+  
+}
+
+.card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.card__btn {
+  background-color: #4337de;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.card__btn:hover {
+  background-color: #3329b5;
+}

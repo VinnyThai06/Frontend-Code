@@ -1,0 +1,17 @@
+<header> 
+  <h1> Top 3 Spotify Songs </h1>
+  <nav>
+    <div><a href="https://open.spotify.com/track/0VjIjW4GlUZAMYd2vXMi3b"> 1. Blinding Lights - The Weekend</a></div>
+    <div><a href="https://open.spotify.com/track/7qiZfU4dY1lWllzX7mPBI3"> 2. Shape of You - Ed Sheeran</a></div>
+    <div><a href="https://open.spotify.com/track/2QjOHCTQ1Jl3zawyYOpxh6"> 3. Sweater Weather - The Neighbourhood</a></div>
+  </nav>
+</header>
+
+<main>
+  <p> As of May 2026, the top three most-streamed songs of all time on Spotify are:<br>"Blinding Lights" by The Weeknd (~5.4 billion streams)<br>"Shape of You" by Ed Sheeran (~4.9 billion streams)<br>"Sweater Weather" by The Neighbourhood (~4.59 billion streams)
+  </p>
+</main>
+
+<footer>
+  <p> Data by Google AI Overview </p>
+</footer>

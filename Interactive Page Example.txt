@@ -1,0 +1,43 @@
+<html>
+  <header>
+    <title>Contact Me</title>
+  </header>
+
+  <body>
+    <h1>Contact Me Page</h1>
+    <p>This form is dedicated to contacting me. Provide the information below so I can easily reach out to you. Thank you. </p>
+
+    <form>
+      <label for="name"> Name:</label>
+      <input id="name" type="text"/>
+
+      <br>
+
+      <label for="email"> Email:</label>
+      <input id="email" type="email"/>
+
+      <br>
+
+      <label for="comment"> Comment:</label><br>
+      <textarea id="comment" rows="5"cols="30"></textarea>
+
+      <br>
+
+      <p>How would you like to talk?</p>
+      <input type="radio" name="contactinperson"/>In-person <br>
+      <input type="radio" name="contactdigitally"/>Digitally <br>
+      <input type="radio" name="contactvirtually"/>Virtually
+
+      <br>
+
+      <p>Do you have these?</p>
+      <input type="checkbox"/> Reliable form of transportation. <br>
+      <input type="checkbox"/> Reliable internet connection. <br>
+      <input type="checkbox"/> Reliable personal device.
+
+      <br>
+      <br>
+      <input type="submit" value="Send Message"/>
+    </form>
+  </body>
+</html>

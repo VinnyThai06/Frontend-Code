@@ -1,0 +1,48 @@
+<header>
+  <h1>My Routine Today</h1>
+  <nav><ul>
+    <li><a href="#">More About Me</a></li>
+    <li><a href="#">My Socials</a></li>
+  </nav></u>
+</header>
+
+<main>
+  <h2>The Day Step-By-Step</h2>
+  <p>12am - Wake up and doom scroll
+    <ul>
+      <li>TikTok</li>
+      <li>Instagram</li>
+    </ul>
+  </p>
+  <p>1pm - Get out of bed and use the restroom
+    <ol>
+      <li>Use the toilet</li>
+      <li>Brush my teeth</li>
+      <li>Freshen up</li>
+    </ol>
+  </p>
+  <p>2-3pm - Text my GF</p>
+  <p>4-7pm - Play Apex with the boys
+    <ul>
+      <li>Tyler</li>
+      <li>Aj</li>
+    </ul>
+  </p>
+  <p>8pm - Play basketball with my dad</p>
+  <p>9pm - Eat curry noodles for dinner 
+    <ol>
+      <li>Rice Noodles</li>
+      <li>Curry Broth</li>
+      <li>Chicken</li>
+      <li>Carrots</li>
+      <li>Scallions</li>
+    </ol>
+    <img src="https://feedthepudge.com/wp-content/uploads/2024/02/DSC04849-750x500.jpg" alt="Vietnamese Curry Noodle Soup">
+  </p>
+  <p>10pm - Work on software devloping</p>
+</main>
+
+<footer>
+  <p><b>Created By:Vincent Thai</b><br>
+  © 2025 My Routine Today</p>
+</footer>

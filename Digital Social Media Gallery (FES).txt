@@ -1,0 +1,10 @@
+<h1> My Top 3 Social Media Platorms </h1>
+<h2> 1. Youtube </h2>
+<a href="https://youtube.com" target="_blank"> <img src="https://images.icon-icons.com/1488/PNG/512/5295-youtube-i_102568.png" alt="Youtube Logo"> </a>
+<p> This is used for long-form content.
+<h2> 2. Instagram </h2>
+<a href="https://instagram.com" target="_blank"> <img src="https://static.vecteezy.com/system/resources/thumbnails/065/386/516/small/instagram-circle-logo-icon-ig-app-transparent-background-premium-social-media-design-for-digital-download-free-png.png" alt="Instagram Logo"> </a>
+<p> This is used for online social connections and short-form content. </p>
+<h2> 3. TikTok </h2>
+<a href="https://tiktok.com" target="_blank"> <img src="https://static.vecteezy.com/system/resources/thumbnails/018/930/574/small/tiktok-logo-tikok-icon-transparent-tikok-app-logo-free-png.png" alt="TikTok Logo"> </a>
+<p> This is used for short-form content. </p>
